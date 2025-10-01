@@ -1,0 +1,8 @@
+A : Client
+B : domaine
+C : Serveur
+1 : Navigateur
+2 : Requete
+3 : traitement
+4 : Reponse
+5 : Affichage de la reponse
